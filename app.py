@@ -154,7 +154,8 @@ BUILDING_OPTIONS = [
 
 CONSTRUCTION_OPTIONS = [
     "RCC",
-    "Steel Frame",
+    "Steel",
+    "Composite"
     
 ]
 
