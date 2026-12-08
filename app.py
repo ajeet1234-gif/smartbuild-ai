@@ -154,8 +154,7 @@ BUILDING_OPTIONS = [
 CONSTRUCTION_OPTIONS = [
     "RCC",
     "Load Bearing",
-    "Steel Frame",
-    "Precast"
+    "Steel Frame"
 ]
 
 # ---------------- HEADER ----------------
