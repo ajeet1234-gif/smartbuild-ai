@@ -149,12 +149,13 @@ BUILDING_OPTIONS = [
     "Residential",
     "Commercial",
     "Industrial"
+
 ]
 
 CONSTRUCTION_OPTIONS = [
     "RCC",
-    "Load Bearing",
-    "Steel Frame"
+    "Steel Frame",
+    
 ]
 
 # ---------------- HEADER ----------------
